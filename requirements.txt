@@ -1,0 +1,7 @@
+# Tested with Python 3.11. The saved models need this exact scikit-learn version.
+flask==3.1.3
+scikit-learn==1.9.0
+xgboost==3.2.0
+torch==2.15.0                  # needed by sentence-transformers
+sentence-transformers==6.3.0   # text similarity (all-MiniLM-L6-v2, ~92 MB, downloaded once)
+pytest==9.2.0                  # tests

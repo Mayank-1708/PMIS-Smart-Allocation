@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560">
+<rect width="100%" height="100%" rx="28" fill="#0f1720"/>
+<text x="42" y="42" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#f8f3ea">SHAP Global Feature Importance</text>
+<text x="42" y="97" font-family="Arial" font-size="16" fill="#dbe7ef">skill_similarity</text>
+<rect x="300" y="72" width="680" height="38" rx="14" fill="#80d8ff"/>
+<text x="994" y="97" font-family="Arial" font-size="16" fill="#f8f3ea">0.3930</text>
+<text x="42" y="147" font-family="Arial" font-size="16" fill="#dbe7ef">semantic_similarity</text>
+<rect x="300" y="122" width="318" height="38" rx="14" fill="#80d8ff"/>
+<text x="632" y="147" font-family="Arial" font-size="16" fill="#f8f3ea">0.1839</text>
+<text x="42" y="197" font-family="Arial" font-size="16" fill="#dbe7ef">success_probability_rule</text>
+<rect x="300" y="172" width="245" height="38" rx="14" fill="#80d8ff"/>
+<text x="559" y="197" font-family="Arial" font-size="16" fill="#f8f3ea">0.1421</text>
+<text x="42" y="247" font-family="Arial" font-size="16" fill="#dbe7ef">location_fit</text>
+<rect x="300" y="222" width="136" height="38" rx="14" fill="#80d8ff"/>
+<text x="450" y="247" font-family="Arial" font-size="16" fill="#f8f3ea">0.0790</text>
+<text x="42" y="297" font-family="Arial" font-size="16" fill="#dbe7ef">sector_fit</text>
+<rect x="300" y="272" width="104" height="38" rx="14" fill="#80d8ff"/>
+<text x="418" y="297" font-family="Arial" font-size="16" fill="#f8f3ea">0.0605</text>
+<text x="42" y="347" font-family="Arial" font-size="16" fill="#dbe7ef">student_preference_fit</text>
+<rect x="300" y="322" width="101" height="38" rx="14" fill="#80d8ff"/>
+<text x="415" y="347" font-family="Arial" font-size="16" fill="#f8f3ea">0.0584</text>
+<text x="42" y="397" font-family="Arial" font-size="16" fill="#dbe7ef">offer_acceptance_probability_rule</text>
+<rect x="300" y="372" width="74" height="38" rx="14" fill="#80d8ff"/>
+<text x="388" y="397" font-family="Arial" font-size="16" fill="#f8f3ea">0.0430</text>
+<text x="42" y="447" font-family="Arial" font-size="16" fill="#dbe7ef">cgpa</text>
+<rect x="300" y="422" width="40" height="38" rx="14" fill="#80d8ff"/>
+<text x="354" y="447" font-family="Arial" font-size="16" fill="#f8f3ea">0.0233</text>
+<text x="42" y="497" font-family="Arial" font-size="16" fill="#dbe7ef">opportunity_gap_score</text>
+<rect x="300" y="472" width="28" height="38" rx="14" fill="#80d8ff"/>
+<text x="342" y="497" font-family="Arial" font-size="16" fill="#f8f3ea">0.0163</text>
+<text x="42" y="547" font-family="Arial" font-size="16" fill="#dbe7ef">project_count</text>
+<rect x="300" y="522" width="0" height="38" rx="14" fill="#80d8ff"/>
+<text x="314" y="547" font-family="Arial" font-size="16" fill="#f8f3ea">0.0002</text>
+</svg>

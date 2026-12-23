@@ -1,0 +1,21 @@
+{
+  "name": "pmis-smart-allocation-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build-web.ts",
+    "watch": "node tools/build-web.ts --watch",
+    "check": "tsc -p web/tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "lottie-web": "^5.13.0",
+    "preact": "^11.2.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "@fontsource-variable/inter": "^5.3.0",
+    "typescript": "^5.9.3"
+  }
+}

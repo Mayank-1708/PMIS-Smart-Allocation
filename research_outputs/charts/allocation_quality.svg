@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520">
+<rect width="100%" height="100%" fill="#f5fbf8"/>
+<text x="40" y="42" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#17202a">Allocation Quality Comparison</text>
+<text x="40" y="106" font-family="Arial" font-size="18" fill="#22303c">Skill-only Top-N</text>
+<rect x="260" y="70" width="652" height="58" rx="18" fill="#6fb4ff" opacity="0.9"/>
+<text x="928" y="106" font-family="Arial" font-size="18" font-weight="700" fill="#17202a">0.5238</text>
+<text x="40" y="192" font-family="Arial" font-size="18" fill="#22303c">Rule-based Hybrid Ranking</text>
+<rect x="260" y="156" width="659" height="58" rx="18" fill="#77d6b1" opacity="0.9"/>
+<text x="935" y="192" font-family="Arial" font-size="18" font-weight="700" fill="#17202a">0.5294</text>
+<text x="40" y="278" font-family="Arial" font-size="18" fill="#22303c">ML-assisted Ranking + Policy Allocation</text>
+<rect x="260" y="242" width="720" height="58" rx="18" fill="#f2c66d" opacity="0.9"/>
+<text x="996" y="278" font-family="Arial" font-size="18" font-weight="700" fill="#17202a">0.5784</text>
+<text x="40" y="364" font-family="Arial" font-size="18" fill="#22303c">ML-assisted Modified Gale-Shapley</text>
+<rect x="260" y="328" width="616" height="58" rx="18" fill="#ff9f8f" opacity="0.9"/>
+<text x="892" y="364" font-family="Arial" font-size="18" font-weight="700" fill="#17202a">0.4951</text>
+</svg>

@@ -1,0 +1,12 @@
+# installed or generated on each computer
+.venv/
+node_modules/
+web/dist/
+__pycache__/
+.pytest_cache/
+
+# databases and the session key: never commit these
+data/
+instance/
+*.db
+*.db-journal
