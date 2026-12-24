@@ -5,7 +5,7 @@ models, the allocation algorithm, the web app, and the reason behind each choice
 is needed.
 
 To use the app while reading, follow the [demo guide](DEMO.md). To see it first, watch the
-[demo video](docs/pmis-demo.mp4).
+[demo video](docs/pmis-demo-small.mp4).
 
 ## Contents
 
