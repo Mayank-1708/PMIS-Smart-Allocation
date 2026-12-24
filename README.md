@@ -13,11 +13,11 @@ Gale–Shapley stable matching that gives priority to under-represented students
 
 ## Demo video
 
-The complete workflow in 5 minutes, without sound:
+The complete workflow in 4 minutes, without sound, with the company, admin and student screens side by side:
 
-https://github.com/user-attachments/assets/c6d7a18a-9065-4ecc-b1bc-745d748ad3f4
+https://github.com/user-attachments/assets/721073ec-58d8-4004-b94c-462493bfe669
 
-Download: [full quality](docs/pmis-demo.mp4?raw=true) (21 MB) or [small](docs/pmis-demo-small.mp4?raw=true) (9 MB).
+[Download the video](docs/pmis-demo.mp4?raw=true) (7 MB)
 
 ## Version 2
 
@@ -121,7 +121,7 @@ research_outputs/   saved models, their results and charts
 web/                frontend (Preact and TypeScript)
 tools/              web build, demo data, create an admin
 tests/              tests of the API and the complete workflow
-docs/               demo video (small and full quality) and pictures
+docs/               demo video and pictures
 REPORT.md           how everything works, and why
 DEMO.md             demo logins and guided workflow
 ```

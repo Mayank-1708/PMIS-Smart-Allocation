@@ -536,7 +536,7 @@ Your other applications are not affected.`,
           </div>
           <div class="grid g2">
             {offers.map((a) => (
-              <div key={a.id} class="card card-tight card-flat row" style={{ "--gap": "12px" }}>
+              <div key={a.id} class="card card-tight card-flat row offer-row" style={{ "--gap": "12px" }}>
                 <LogoTile name={a.company_name} size={42} />
                 <div class="grow"><div class="strong">{a.role_title}</div><div class="muted small">{a.company_name} · {money(a.stipend)} · preference #{a.student_preference_rank}</div></div>
                 <div class="row" style={{ "--gap": "6px" }}>
