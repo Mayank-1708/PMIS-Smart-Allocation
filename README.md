@@ -6,12 +6,18 @@ Gale–Shapley stable matching that gives priority to under-represented students
 
 ![Short preview of the app](docs/preview.gif)
 
-**[Watch the demo video](docs/pmis-demo-small.mp4)** · **[Demo guide with all logins](DEMO.md)** ·
+**[Watch the demo video](#demo-video)** · **[Demo guide with all logins](DEMO.md)** ·
 **[Full project report](REPORT.md)**
 
-The video is also available in [full quality](docs/pmis-demo.mp4?raw=true) (21 MB, opens as a download).
-
 > Student project by **Mayank** and **Himanshu**. This is not the official PM Internship Scheme portal.
+
+## Demo video
+
+The complete workflow in 5 minutes, without sound:
+
+https://github.com/user-attachments/assets/c6d7a18a-9065-4ecc-b1bc-745d748ad3f4
+
+Download: [full quality](docs/pmis-demo.mp4?raw=true) (21 MB) or [small](docs/pmis-demo-small.mp4?raw=true) (9 MB).
 
 ## Version 2
 

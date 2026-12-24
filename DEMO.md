@@ -1,7 +1,7 @@
 # Demo guide
 
 This guide shows the complete PMIS workflow in about 10 minutes, using ready-made accounts.
-The same workflow is in the [demo video](docs/pmis-demo-small.mp4) (5 minutes, no sound).
+The same workflow is in the [demo video](README.md#demo-video) (5 minutes, no sound).
 
 ## Before you start
 
